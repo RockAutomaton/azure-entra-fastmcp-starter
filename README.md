@@ -2,6 +2,8 @@
 
 A minimal, production-ready containerised [FastMCP](https://gofastmcp.com/) (Python) starter template secured with Microsoft Entra ID, structured JSON audit logging, a `/healthz` probe endpoint, and strict Azure Container Apps Bicep infrastructure.
 
+Sister repository (.NET 10 / ASP.NET Core): [azure-entra-mcp-dotnet-starter](https://github.com/RockAutomaton/azure-entra-mcp-dotnet-starter).
+
 ## Highlights
 
 - **Microsoft Entra ID JWT validation** via pure ASGI middleware (`RS256` against cached JWKS, automatic key-rotation refresh on unseen `kid`, multi-audience support, optional v1.0 issuer compatibility, and `scp`/`roles` enforcement).
