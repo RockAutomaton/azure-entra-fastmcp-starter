@@ -181,3 +181,7 @@ ContainerAppConsoleLogs
 - Token counts use a deterministic zero-network estimator (~4 chars/token) behind the `TokenCounter` protocol in `src/entra_fastmcp/audit.py`; swap in your model's exact tokenizer if needed.
 - `EntraJWTAuthMiddleware` is pure ASGI middleware (not `BaseHTTPMiddleware`) to preserve streaming compatibility.
 - License: MIT
+
+## Need This Deployed in Your Azure Tenant?
+
+I build and ship production Entra-secured MCP servers in Python or .NET via **Rock Automaton** — [see fixed-fee sprints & interactive demo →](https://yellow-water-08d0f590f.5.azurestaticapps.net/#services)
